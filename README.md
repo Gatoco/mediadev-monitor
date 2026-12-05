@@ -27,7 +27,9 @@ Monitoreo de disponibilidad, versiones, Site Health y diagnóstico de sitios Wor
 
 ## Estado de la cartera (en vivo)
 
-Semáforo de 4 estados sobre los 28 sitios del portafolio de MediaDev.CL:
+Semáforo de 4 estados sobre los 28 sitios en vigilancia activa, de las **128 páginas
+WordPress** que administra MediaDev.CL. El resto entra por `config/sites.php` sin
+tocar código.
 
 | Estado | Sitios | Qué significa |
 |:--|--:|:--|
@@ -56,7 +58,7 @@ SemaOPS no instala nada en los sitios monitoreados. Usa mecanismos nativos de Wo
 - **Versiones y updates pendientes**: core (rojo), plugins y temas (amarillo).
 - **Site Health y actividad reciente**: métricas vía REST con Application Passwords.
 - **Notificaciones**: agente de eventos (caída, recuperación, nueva versión) con resumen horario por Telegram y correo.
-- **Mission Control** (`/`): una sola interfaz para feria y kiosko (F11). Matriz de salud de los 28 sitios, semáforo global y demo interactiva de caída con diagnóstico asistido (simulación local, no toca datos reales). Feed JSON en `/status.json`.
+- **Mission Control** (`/`): una sola interfaz para feria y kiosko (F11). Matriz de salud de los sitios en vigilancia (28 hoy, sobre las 128 páginas que administra MediaDev), semáforo global y demo interactiva de caída con diagnóstico asistido (simulación local, no toca datos reales). Feed JSON en `/status.json`.
 - **CLI**: `php artisan monitor:check all`, con exit codes `0` / `1` / `2`.
 
 ### Arquitectura
@@ -263,7 +265,7 @@ Proyecto académico de la asignatura **Innovación y Emprendimiento III (FGIE03)
 
 ## Roadmap
 
-- [x] Análisis de cliente (28 sitios de MediaDev verificados)
+- [x] Análisis de cliente (28 sitios de MediaDev verificados en vigilancia; 128 páginas en el catálogo del cliente)
 - [x] Propuesta y especificaciones
 - [x] Diseño técnico
 - [x] Migración a Laravel 12
